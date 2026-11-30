@@ -232,3 +232,12 @@ Status of each application is hers to say.
   retry), so YC coverage was partial this week. Skipped: Syd Life AI (asks a hard-science
   degree), Global Development Incubator (3-6 yrs), Skio and Welocalize (customer success
   and junior coordinator), RemoteJobsOne (aggregator reposts with US pay ranges).
+- Round 10, 30 Nov (Monday sweep, nothing emailed, Gmail still on the work account):
+  Berry Virtual MedVirtual / AI Virtual (AI Researcher & Implementation Coordinator,
+  India eligible, paid in USD, unverified on their own board). The YC half was
+  rate-limited again (685 of about 1,477 failed), so YC coverage was partial.
+  Skipped: Wikimedia Foundation Program Delivery Coordinator (6-month contract, EST
+  hours, local-currency pay, asks 2-3 yrs), Internet Society (3+ yrs, local currency),
+  ProudZone (equity only), Indigo VC (3+ yrs leading people), Berry's AI
+  Implementation Specialist (n8n and API engineering), HighLevel Manager Implementation
+  (3+ yrs, people management).
